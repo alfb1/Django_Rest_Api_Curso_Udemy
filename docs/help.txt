@@ -1,0 +1,4 @@
+Import "rest_framework" could not be resolved. But I have installed djangorestframework, I don't know what is going wrong
+
+https://stackoverflow.com/questions/65369567/import-rest-framework-could-not-be-resolved-but-i-have-installed-djangorestfr
+

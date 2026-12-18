@@ -1,0 +1,1 @@
+C:\andre\cursos\udemy\django\.venv\scripts\activate
